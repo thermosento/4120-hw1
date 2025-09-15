@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Path@Penn - Course Scheduler</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="penn-logo">
+            <img src="path.png" alt="Path@Penn Logo" />
+        </div>
+    </header>
+
+    <nav class="nav">
+        <a href="#" class="nav-link">Home</a>
+    </nav>
+
+    <div class="search-container">
+        <div class="search-wrapper">
+            <input type="text" class="search-input" placeholder="Search for a course...">
+            <div class="search-icon">
+                <img src="search.png" />
+            </div>
+            <button class="filter-btn">☰</button>
+        </div>
+    </div>
+
+    <div class="cart-section">
+        <h2 class="cart-title">Primary Cart</h2>
+        
+        <div class="course-item">
+            <div class="course-checkbox"></div>
+            <div class="course-info">
+                <div class="course-code">CIS 3200 001</div>
+                <div class="course-time">3:30 MW</div>
+                <div class="course-stats">
+                    <div class="stat">
+                        <span class="stat-label">Quality:</span>
+                        <span class="stat-value quality-value">2.8</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Difficulty:</span>
+                        <span class="stat-value difficulty-value">3.5</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="course-item">
+            <div class="course-checkbox"></div>
+            <div class="course-info">
+                <div class="course-code">CIS 4210 401</div>
+                <div class="course-time">3:30 MW</div>
+                <div class="course-stats">
+                    <div class="stat">
+                        <span class="stat-label">Quality:</span>
+                        <span class="stat-value quality-value">2.8</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Difficulty:</span>
+                        <span class="stat-value difficulty-value">3.5</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="course-item">
+            <div class="course-checkbox"></div>
+            <div class="course-info">
+                <div class="course-code">CIS 4120 401</div>
+                <div class="course-time">3:30 MW</div>
+                <div class="course-stats">
+                    <div class="stat">
+                        <span class="stat-label">Quality:</span>
+                        <span class="stat-value quality-value">2.8</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Difficulty:</span>
+                        <span class="stat-value difficulty-value">3.5</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="course-item">
+            <div class="course-checkbox"></div>
+            <div class="course-info">
+                <div class="course-code">CIS 4500 401</div>
+                <div class="course-time">3:30 MW</div>
+                <div class="course-stats">
+                    <div class="stat">
+                        <span class="stat-label">Quality:</span>
+                        <span class="stat-value quality-value">2.8</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Difficulty:</span>
+                        <span class="stat-value difficulty-value">3.5</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="course-item">
+            <div class="course-checkbox"></div>
+            <div class="course-info">
+                <div class="course-code">EAS 2030 001</div>
+                <div class="course-time">3:30 MW</div>
+                <div class="course-stats">
+                    <div class="stat">
+                        <span class="stat-label">Quality:</span>
+                        <span class="stat-value quality-value">2.8</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Difficulty:</span>
+                        <span class="stat-value difficulty-value">3.5</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="actions">
+        <button class="btn btn-secondary">Degree Audit</button>
+        <button class="btn btn-primary">Primary Cart ▼</button>
+    </div>
+
+    <div class="schedule-grid">
+        <div class="week-header">
+            <div class="time-header"></div>
+            <div class="day-header">Mon</div>
+            <div class="day-header">Tue</div>
+            <div class="day-header">Wed</div>
+            <div class="day-header">Thu</div>
+            <div class="day-header">Fri</div>
+        </div>
+
+        <div class="schedule-body">
+            <div class="time-slot">10 AM</div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+
+            <div class="time-slot">11 AM</div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+
+            <div class="time-slot">12 PM</div>
+            <div class="schedule-cell">
+                <div class="class-block cis-4500">CIS 4500 401</div>
+            </div>
+            <div class="schedule-cell">
+                <div class="class-block cis-4210">CIS 4210 401</div>
+            </div>
+            <div class="schedule-cell">
+                <div class="class-block cis-4500">CIS 4500 401</div>
+            </div>
+            <div class="schedule-cell">
+                <div class="class-block cis-4210">CIS 4210 401</div>
+            </div>
+            <div class="schedule-cell"></div>
+
+            <div class="time-slot">1 PM</div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+
+            <div class="time-slot">2 PM</div>
+            <div class="schedule-cell">
+                <div class="class-block cis-4120">CIS 4120 401</div>
+            </div>
+            <div class="schedule-cell">
+                <div class="class-block eas-2030">EAS 2030 001</div>
+            </div>
+            <div class="schedule-cell">
+                <div class="class-block cis-4120">CIS 4120 401</div>
+            </div>
+            <div class="schedule-cell">
+                <div class="class-block eas-2030">EAS 2030 001</div>
+            </div>
+            <div class="schedule-cell"></div>
+
+            <div class="time-slot">3 PM</div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+
+            <div class="time-slot">4 PM</div>
+            <div class="schedule-cell">
+                <div class="class-block cis-3200">CIS 3200 001</div>
+            </div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell">
+                <div class="class-block cis-3200">CIS 3200 001</div>
+            </div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+
+            <div class="time-slot">5 PM</div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+            <div class="schedule-cell"></div>
+        </div>
+    </div>
+</body>
+</html>
